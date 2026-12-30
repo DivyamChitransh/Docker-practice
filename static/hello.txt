@@ -1,0 +1,6 @@
+Hello from Nginx Static Server!
+
+This file is being served directly by Nginx,
+not by App 1 or App 2.
+
+Nginx Static File Serving is Working Successfully!
