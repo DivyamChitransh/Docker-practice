@@ -1,0 +1,12 @@
+name: Build Docker image
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      -users: actions/checkout@v5
+
+      -run: docker build -t docker-demo:${{github.sha}} .
